@@ -1,0 +1,51 @@
+{
+  "dependencies": [
+    {
+      "name": "flixel",
+      "type": "haxelib"
+    },
+    {
+      "name": "flixel-addons",
+      "type": "haxelib"
+    },
+    {
+      "name": "flixel-ui",
+      "type": "haxelib"
+    },
+    {
+      "name": "hxcpp",
+      "type": "haxelib"
+    },
+    {
+      "name": "jsonpatch",
+      "type": "haxelib"
+    },
+    {
+      "name": "jsonpath",
+      "type": "haxelib"
+    },
+    {
+      "name": "lime",
+      "type": "haxelib"
+    },
+    {
+      "name": "openfl",
+      "type": "haxelib"
+    },
+    {
+      "name": "polymod",
+      "type": "dev",
+      "path": "../.."
+    },
+    {
+      "name": "thx.core",
+      "type": "git",
+      "ref": "master",
+      "url": "https://github.com/fponticelli/thx.core"
+    },
+    {
+      "name": "thx.semver",
+      "type": "haxelib"
+    }
+  ]
+}
